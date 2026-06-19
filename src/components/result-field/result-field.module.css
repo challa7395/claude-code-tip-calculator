@@ -1,0 +1,2 @@
+/* Read-only styling is handled by shared.module.css (.inputWrapper input.readonly)
+   to ensure correct specificity against the base .inputWrapper input rule. */

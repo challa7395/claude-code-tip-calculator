@@ -1,0 +1,91 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #f0f2f5;
+  padding: 1.5rem;
+  gap: 1.25rem;
+}
+
+.pageTitle {
+  font-size: 1.3rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #374151;
+  margin: 0;
+  width: 100%;
+  max-width: 720px;
+  text-align: center;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+  padding: 2rem 2.25rem;
+  width: 100%;
+  max-width: 720px;
+}
+
+.twoCol {
+  display: flex;
+  gap: 0;
+  align-items: stretch;
+}
+
+.colLeft {
+  flex: 1;
+  min-width: 0;
+}
+
+.colDivider {
+  width: 1px;
+  background: #e5e7eb;
+  margin: 0 2rem;
+  flex-shrink: 0;
+}
+
+.colRight {
+  flex: 1;
+  min-width: 0;
+}
+
+.resetBtn {
+  margin-top: 2rem;
+  width: 100%;
+  padding: 0.75rem 1rem;
+  background: #f3f4f6;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #374151;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+
+.resetBtn:hover {
+  background: #fee2e2;
+  border-color: #fca5a5;
+  color: #dc2626;
+}
+
+@media (max-width: 640px) {
+  .card {
+    padding: 1.5rem 1.25rem;
+  }
+
+  .twoCol {
+    flex-direction: column;
+  }
+
+  .colDivider {
+    width: auto;
+    height: 1px;
+    margin: 1.5rem 0;
+  }
+}
